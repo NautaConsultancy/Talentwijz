@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+.vercel
+dist/
+.astro/
+# Nooit een WordPress-database of volledige backup committen
+*.sql
+*.sql.gz
+backup*/
